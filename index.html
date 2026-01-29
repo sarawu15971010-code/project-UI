@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ระบบเฝ้าระวังผู้ป่วยติดเตียง แบบ Real-time ผ่าน WebSocket">
+  <title>BedMonitor - ระบบเฝ้าระวังผู้ป่วยติดเตียง</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b82f6'/%3E%3Ccircle cx='16' cy='16' r='6' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- App Root -->
+  <div id="app">
+    <!-- Loading State -->
+    <div class="loading min-h-screen">
+      <div class="loading__spinner"></div>
+      <span class="loading__text">กำลังโหลด...</span>
+    </div>
+  </div>
+
+  <!-- Scripts - Load in order -->
+  <!-- Core -->
+  <script src="js/store.js"></script>
+  
+  <!-- Icons -->
+  <script src="js/components/Icons.js"></script>
+  
+  <!-- Agents -->
+  <script src="js/agents/ws-connection.js"></script>
+  <script src="js/agents/telemetry.js"></script>
+  <script src="js/agents/alert-inbox.js"></script>
+  <script src="js/agents/ack.js"></script>
+  <script src="js/agents/config.js"></script>
+  <script src="js/agents/ui-state.js"></script>
+  
+  <!-- Components -->
+  <script src="js/components/Toast.js"></script>
+  <script src="js/components/Components.js"></script>
+  
+  <!-- Pages -->
+  <script src="js/pages/Dashboard.js"></script>
+  <script src="js/pages/PatientDetail.js"></script>
+  <script src="js/pages/AlertsInbox.js"></script>
+  <script src="js/pages/AlertDetail.js"></script>
+  <script src="js/pages/Settings.js"></script>
+  
+  <!-- Main App -->
+  <script src="js/app.js"></script>
+</body>
+</html>

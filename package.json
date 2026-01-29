@@ -1,0 +1,24 @@
+{
+    "name": "bedridden-monitoring-ui",
+    "version": "0.1.0",
+    "description": "Bedridden Patient Monitoring UI - Real-time WebSocket Dashboard",
+    "main": "mock-server.js",
+    "scripts": {
+        "server": "node mock-server.js",
+        "start": "npx live-server --port=5500 --open=/index.html"
+    },
+    "keywords": [
+        "healthcare",
+        "monitoring",
+        "websocket",
+        "iot"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "ws": "^8.14.2"
+    },
+    "devDependencies": {
+        "live-server": "^1.2.2"
+    }
+}
